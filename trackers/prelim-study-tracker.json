@@ -95,7 +95,13 @@
    "id": "99db96a8-baa7-47ff-9f11-c716c0f4a254",
    "title": "optics",
    "status": 0,
-   "resources": [],
+   "resources": [
+    {
+     "id": "166712e4-9a45-4f55-888e-2422e92dd2fc",
+     "name": "lect",
+     "link": ""
+    }
+   ],
    "start": 11,
    "span": 1
   }
