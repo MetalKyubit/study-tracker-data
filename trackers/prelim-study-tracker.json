@@ -30,7 +30,7 @@
   {
    "id": "bca83dd3-b07a-4356-8338-11af53d15b3b",
    "title": "Electric Dipole transitions",
-   "status": 1,
+   "status": 2,
    "resources": [],
    "start": 9,
    "span": 1
@@ -38,7 +38,7 @@
   {
    "id": "0ba12b98-ccac-4ba9-9f94-3d8c7f768aa1",
    "title": "Quadrupole Transitions",
-   "status": 1,
+   "status": 2,
    "resources": [],
    "start": 9,
    "span": 1
